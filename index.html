@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Leandro Corrêa</title>
+  <meta name="description" content="Leandro Corrêa — perfil profissional e LinkedIn." />
+  <meta property="og:title" content="Leandro Corrêa" />
+  <meta property="og:description" content="Leandro Corrêa — perfil profissional e LinkedIn." />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Leandro Corrêa" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Syne:wght@300;400;700&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --primary: #660099;
+      --background: #0f0f0f;
+      --foreground: #f5f5f5;
+      --font-heading: 'Bebas Neue', sans-serif;
+      --font-sans: 'Syne', sans-serif;
+    }
+
+    html, body {
+      height: 100%;
+      background-color: var(--background);
+      color: var(--foreground);
+      font-family: var(--font-sans);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    main {
+      position: relative;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      background-color: var(--background);
+    }
+
+    .bg-grid {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      pointer-events: none;
+    }
+    .bg-grid svg {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      opacity: 0.04;
+    }
+    .line-v-left {
+      position: absolute;
+      top: 0; left: 0;
+      width: 1px;
+      height: 40vh;
+      background: var(--primary);
+      transform-origin: top;
+      animation: growDown 0.8s 0.2s ease-out both;
+    }
+    .line-v-right {
+      position: absolute;
+      bottom: 0; right: 0;
+      width: 1px;
+      height: 40vh;
+      background: var(--primary);
+      transform-origin: bottom;
+      animation: growDown 0.8s 0.4s ease-out both;
+    }
+    .line-h {
+      position: absolute;
+      left: 0; right: 0;
+      top: 50%;
+      height: 1px;
+      background: rgba(102, 0, 153, 0.2);
+      transform-origin: left;
+      animation: growRight 1.2s 0.6s ease-out both;
+    }
+
+    @keyframes growDown {
+      from { transform: scaleY(0); }
+      to   { transform: scaleY(1); }
+    }
+    @keyframes growRight {
+      from { transform: scaleX(0); }
+      to   { transform: scaleX(1); }
+    }
+
+    .content {
+      position: relative;
+      z-index: 10;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      padding: 0 1rem;
+    }
+
+    .name-wrap { overflow: hidden; }
+
+    h1 {
+      font-family: var(--font-heading);
+      font-size: clamp(3.5rem, 16vw, 14rem);
+      line-height: 1;
+      letter-spacing: -0.01em;
+      color: var(--foreground);
+      user-select: none;
+      animation: revealUp 0.7s cubic-bezier(0.16, 1, 0.3, 1) both;
+    }
+    h1.delay { animation-delay: 0.08s; }
+
+    @keyframes revealUp {
+      from { transform: translateY(110%); opacity: 0; }
+      to   { transform: translateY(0);    opacity: 1; }
+    }
+
+    .divider {
+      width: 100%;
+      height: 1px;
+      background: var(--primary);
+      margin: 1.5rem 0 2rem;
+      transform-origin: left;
+      animation: growRight 0.6s 0.5s ease-out both;
+    }
+
+    .linkedin-link {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      overflow: hidden;
+      text-decoration: none;
+      animation: fadeUp 0.5s 0.7s ease-out both;
+    }
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(16px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    .linkedin-fill {
+      position: absolute;
+      inset: 0;
+      background: var(--primary);
+      transform-origin: left;
+      transform: scaleX(0);
+      transition: transform 0.3s ease-out;
+      border-radius: 2px;
+    }
+    .linkedin-link:hover .linkedin-fill { transform: scaleX(1); }
+
+    .linkedin-inner {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      padding: 0.75rem 1.25rem;
+      border: 1px solid var(--primary);
+      color: var(--primary);
+      border-radius: 2px;
+      transition: color 0.3s ease-out;
+    }
+    .linkedin-link:hover .linkedin-inner { color: var(--background); }
+
+    .linkedin-label {
+      font-family: var(--font-sans);
+      font-size: 0.875rem;
+      font-weight: 700;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+    }
+
+    .arrow {
+      width: 14px; height: 14px;
+      transition: transform 0.3s ease-out;
+    }
+    .linkedin-link:hover .arrow { transform: translateX(4px); }
+  </style>
+</head>
+<body>
+  <main aria-label="Leandro Corrêa">
+    <div class="bg-grid" aria-hidden="true">
+      <svg xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+            <path d="M 60 0 L 0 0 0 60" fill="none" stroke="white" stroke-width="0.5"/>
+          </pattern>
+        </defs>
+        <rect width="100%" height="100%" fill="url(#grid)"/>
+      </svg>
+      <div class="line-v-left"></div>
+      <div class="line-v-right"></div>
+      <div class="line-h"></div>
+    </div>
+
+    <div class="content">
+      <div class="name-wrap"><h1>LEANDRO</h1></div>
+      <div class="name-wrap"><h1 class="delay">CORRÊA</h1></div>
+      <div class="divider" aria-hidden="true"></div>
+      <a
+        href="https://www.linkedin.com/in/leandrocorrea/"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="linkedin-link"
+        aria-label="Ver perfil de Leandro Corrêa no LinkedIn"
+      >
+        <span class="linkedin-fill" aria-hidden="true"></span>
+        <span class="linkedin-inner">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="20" height="20" aria-hidden="true">
+            <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+          </svg>
+          <span class="linkedin-label">LinkedIn</span>
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="currentColor" class="arrow" aria-hidden="true">
+            <path fill-rule="evenodd" d="M6.22 3.22a.75.75 0 0 1 1.06 0l4.25 4.25a.75.75 0 0 1 0 1.06l-4.25 4.25a.75.75 0 0 1-1.06-1.06L9.94 8 6.22 4.28a.75.75 0 0 1 0-1.06Z" clip-rule="evenodd"/>
+          </svg>
+        </span>
+      </a>
+    </div>
+  </main>
+</body>
+</html>
